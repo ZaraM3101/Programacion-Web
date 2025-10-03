@@ -1,0 +1,35 @@
+.flex-container {
+  display: flex;   /* Activa Flexbox en el contenedor */
+  justify-content: space-around; /* Distribuye los ítems equitativamente en el eje principal */
+  align-items: center; /* Centra verticalmente en el eje secundario */
+  height: 150px;   /* Altura del contenedor */
+  background: rgb(220, 177, 231); /* Color de fondo */
+  border-radius: 10px;
+}
+.item {
+  background: white; /* Color de fondo de cada ítem */
+  color: black; /* Texto blanco */
+  padding: 20px; /* Espaciado interno */
+  border-radius: 10px; /* Bordes redondeados */
+}
+.grid-container {
+  margin:10px 0 0 0 ;
+  display: grid; /* Activa Grid en el contenedor */
+  grid-template-columns: repeat(2, 1fr); /* Crea 2 columnas iguales */
+  gap: 15px; /* Espacio entre elementos */
+  background: rgb(220, 177, 231); /* Fondo del grid */
+  padding: 10px; /* Espaciado interno */
+  border-radius: 10px;
+}
+.item2 {
+  background: whitesmoke; /* Fondo rojo */
+  color:black; /* Texto blanco */
+  padding: 10px; /* Espaciado interno */
+  text-align: center; /* Centrar texto */
+  border-radius: 10px; /* Bordes redondeados */
+  box-shadow: 1px 1px 5px rgba(0,0,0,0.3); /* Sombra */
+  aspect-ratio: 1 / 1; /* Mantener proporción cuadrada */
+  justify-self: center;
+  
+}
+

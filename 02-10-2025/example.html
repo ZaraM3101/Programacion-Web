@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apartment Booking Form</title>
+    <link rel="stylesheet" href="pretty.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Apartment Booking Form</h1>
+            <p>Reserve Your Perfect Home in Just a Few Steps!</p>
+            <img src="https://i.ibb.co/XDBtCVn/tower-logo.png" alt="logo" class="logo">
+        </div>
+
+        <form id="bookingForm">
+            <label for="fullname">Applicant's Full Name:</label>
+            <input type="text" id="fullname" name="fullname" required>
+
+            <div class="row">
+                <div>
+                    <label for="contact">Contact Number:</label>
+                    <input type="tel" id="contact" name="contact" required>
+                </div>
+                <div>
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+            </div>
+
+            <h2>Apartment Details</h2>
+
+            <div class="radio-group">
+                <label>Preferred Apartment Type:</label><br>
+                <input type="radio" id="studio" name="apartment" value="Studio" required>
+                <label for="studio">Studio</label>
+
+                <input type="radio" id="one" name="apartment" value="1-Bedroom">
+                <label for="one">1-Bedroom</label>
+
+                <input type="radio" id="two" name="apartment" value="2-Bedroom">
+                <label for="two">2-Bedroom</label>
+
+                <input type="radio" id="three" name="apartment" value="3-Bedroom">
+                <label for="three">3-Bedroom</label>
+
+                <input type="radio" id="four" name="apartment" value="4-Bedroom">
+                <label for="four">4-Bedroom</label>
+            </div>
+
+            <div class="row">
+                <div>
+                    <label for="movein">Preferred Move-In Date:</label>
+                    <input type="date" id="movein" name="movein" required>
+                </div>
+                <div>
+                    <label for="floor">Preferred Floor:</label>
+                    <input type="text" id="floor" name="floor">
+                </div>
+            </div>
+
+            <h2>Additional Requests</h2>
+            <textarea id="requests" name="requests" rows="4" placeholder="(Please mention any special requests or requirements, such as parking, pet-friendly apartments, etc.)"></textarea>
+
+            <button type="submit" class="submit-btn">Submit</button>
+        </form>
+    </div>
+    
+    <script src="move.js"></script>
+</body>
+</html>

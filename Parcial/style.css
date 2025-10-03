@@ -1,0 +1,76 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffd6e8, #ffe6f0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Cajita principal */
+section {
+  background: #fff;
+  padding: 25px;
+  margin: 20px auto;
+  border-radius: 20px;
+  max-width: 350px;
+  box-shadow: 0 8px 20px rgba(255, 105, 180, 0.2);
+  border: 2px solid #ffb6d9;
+  text-align: center;
+}
+
+h2 {
+  color: #ff4fa0;
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+}
+
+label {
+  display: block;
+  margin: 8px 0 5px;
+  font-size: 0.9rem;
+  color: #d63384;
+  font-weight: 500;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  border: 1.5px solid #ff9ac6;
+  outline: none;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+input:focus, select:focus {
+  border-color: #ff4fa0;
+  box-shadow: 0 0 6px rgba(255, 79, 160, 0.4);
+}
+
+/* Botoncito cute */
+button {
+  background: linear-gradient(135deg, #ff7bbd, #ff4fa0);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #ff4fa0, #ff2e93);
+}
+
+.resultado {
+  font-weight: bold;
+  color: #ff4fa0;
+}
+
+.error {
+  color: #ff3366;
+  font-size: 0.85em;
+}
